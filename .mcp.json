@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "shop-inventory": {
+      "command": "uv",
+      "args": ["run", "shop-inventory-mcp"]
+    }
+  }
+}
